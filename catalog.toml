@@ -1,0 +1,367 @@
+# Showtime catalog, format 1.
+# Windows rules match uninstall entries (regexes, anchored). macOS rules match
+# .app bundles. All rules are first guesses until checked against real installs.
+format = 1
+
+# ---- Network ----
+
+[[app]]
+id = "araneo"
+name = "Araneo"
+vendor = "Luminex"
+kind = "app"
+group = "network"
+badge = "Ar"
+download = "https://www.luminex.be/download-araneo/"
+[app.windows]
+display_name = '^(Luminex )?Araneo( \d.*)?$'
+publisher = '^Luminex'
+[app.macos]
+bundle_id = '^be\.luminex\.'
+bundle_name = '^Araneo$'
+
+[[app]]
+id = "wireshark"
+name = "Wireshark"
+vendor = "Wireshark Foundation"
+kind = "app"
+group = "network"
+badge = "Ws"
+download = "https://www.wireshark.org/download.html"
+[app.windows]
+display_name = '^Wireshark( \d[\d.]*)?( \(?(64-bit|x64)\)?)?$'
+publisher = 'Wireshark'
+exe = "Wireshark.exe"
+[app.macos]
+bundle_id = '^org\.wireshark\.Wireshark$'
+bundle_name = '^Wireshark$'
+
+# ---- Loudspeakers ----
+
+[[app]]
+id = "array-intelligence"
+name = "Array Intelligence"
+vendor = "Adamson"
+kind = "app"
+group = "loudspeakers"
+badge = "AI"
+download = "https://legacy.adamson.ai/support/downloads-directory/design-and-control/arrayintelligence"
+[app.windows]
+display_name = '^(Adamson )?Array ?Intelligence( \d.*)?$'
+publisher = '^Adamson'
+[app.macos]
+bundle_id = '^com\.adamson.*(Array|AI)'
+bundle_name = '^Array ?Intelligence$'
+
+[[app]]
+id = "milan-manager"
+name = "Milan Manager"
+vendor = "Central Point Solutions (L-Acoustics, d&b audiotechnik)"
+kind = "app"
+group = "loudspeakers"
+badge = "MM"
+download = "https://milanmanager.com/"
+[app.windows]
+display_name = '^Milan Manager( \d.*)?$'
+[app.macos]
+bundle_id = '(?i)milan.?manager'
+bundle_name = '^Milan Manager$'
+
+[[app]]
+id = "hive"
+name = "Hive"
+vendor = "KikiSoft"
+kind = "app"
+group = "loudspeakers"
+badge = "Hv"
+alternative_to = "milan-manager"
+download = "https://github.com/christophe-calmejane/Hive/releases/latest"
+[app.windows]
+# unconfirmed: check on the Windows laptop
+display_name = '^Hive( \d.*)?$'
+publisher = '(?i)kikisoft'
+[app.macos]
+# From the 1.4.0 .pkg: the bundle id carries the version (com.kikisoft.Hive1.4).
+bundle_id = '^com\.kikisoft\.Hive(\d.*)?$'
+bundle_name = '^Hive$'
+
+[[app]]
+id = "la-network-manager"
+name = "Network Manager"
+vendor = "L-Acoustics"
+kind = "app"
+group = "loudspeakers"
+badge = "NM"
+download = "https://www.l-acoustics.com/products/network-manager/"
+[app.windows]
+display_name = '^(LA )?Network Manager( \d.*)?$'
+publisher = '^L-Acoustics'
+[app.macos]
+bundle_id = '^com\.l-acoustics\..*[Nn]etwork'
+bundle_name = '^(LA )?Network Manager$'
+
+[[app]]
+id = "soundvision"
+name = "Soundvision"
+vendor = "L-Acoustics"
+kind = "app"
+group = "loudspeakers"
+badge = "Sv"
+download = "https://www.l-acoustics.com/products/soundvision/"
+[app.windows]
+display_name = '^Soundvision( \d.*)?$'
+publisher = '^L-Acoustics'
+[app.macos]
+bundle_id = '^com\.l-acoustics\..*[Ss]oundvision'
+bundle_name = '^Soundvision$'
+
+# ---- Dante ----
+
+[[app]]
+id = "dante-controller"
+name = "Dante Controller"
+vendor = "Audinate"
+kind = "app"
+group = "dante"
+badge = "DC"
+download = "https://www.audinate.com/products/software/dante-controller"
+[app.windows]
+display_name = '^Dante Controller( \d.*)?$'
+publisher = '^Audinate'
+exe = "DanteController.exe"
+[app.macos]
+bundle_id = '^com\.audinate\..*[Cc]ontroller'
+bundle_name = '^Dante Controller$'
+
+[[app]]
+id = "dante-virtual-soundcard"
+name = "Dante Virtual Soundcard"
+vendor = "Audinate"
+kind = "app"
+group = "dante"
+badge = "DV"
+download = "https://www.audinate.com/dante-virtual-soundcard"
+[app.windows]
+display_name = '^Dante Virtual Soundcard( \d.*)?$'
+publisher = '^Audinate'
+[app.macos]
+bundle_id = '^com\.audinate\..*(DVS|[Vv]irtual)'
+bundle_name = '^Dante Virtual Soundcard$'
+
+# ---- Frequencies ----
+
+[[app]]
+id = "wireless-workbench"
+name = "Wireless Workbench"
+vendor = "Shure"
+kind = "app"
+group = "frequencies"
+badge = "WW"
+download = "https://www.shure.com/en-US/products/software/wwb"
+[app.windows]
+display_name = '^(Shure )?Wireless Workbench( \d.*)?$'
+publisher = '^Shure'
+[app.macos]
+bundle_id = '^com\.shure\..*(WWB|[Ww]orkbench)'
+bundle_name = '^(Shure )?Wireless Workbench'
+
+[[app]]
+id = "sennheiser-wsm"
+name = "WSM"
+vendor = "Sennheiser"
+kind = "app"
+group = "frequencies"
+badge = "WS"
+download = "https://www.sennheiser.com/wsm"
+[app.windows]
+display_name = '^(Sennheiser )?(WSM|Wireless Systems Manager)( \d.*)?$'
+publisher = '^Sennheiser'
+[app.macos]
+bundle_id = '^com\.sennheiser\..*(WSM|[Ww]ireless)'
+bundle_name = '^(Sennheiser )?WSM$'
+
+# Web UI on the base station: nothing to install, so no discovery rules.
+[[app]]
+id = "spectera"
+name = "Spectera"
+vendor = "Sennheiser"
+kind = "web"
+group = "frequencies"
+badge = "Sp"
+# unconfirmed: doubled 'spectera-webui-webui' segment looks odd; the page loads, but this is not a confirmed canonical URL
+download = "https://www.sennheiser.com/en-be/catalog/products/software/spectera-webui/spectera-webui-webui"
+opens_files = false
+
+# ---- Console editors ----
+
+[[app]]
+id = "digico-offline"
+name = "DiGiCo offline"
+vendor = "DiGiCo"
+kind = "editor"
+badge = "DG"
+# unconfirmed: support portal root, not a direct download page
+download = "https://support.digico.biz/"
+scheme = "build"
+[app.windows]
+display_name = '^(DiGiCo )?(SD|Quantum|S21|S31)\b.*Offline( Software| Editor)?( V?\d.*)?$'
+publisher = '^DiGiCo'
+
+[[app]]
+id = "rivage-pm-editor"
+name = "RIVAGE PM Editor"
+vendor = "Yamaha"
+kind = "editor"
+badge = "RP"
+# unconfirmed: vendor homepage; Yamaha download pages are per version and region
+download = "https://www.yamahaproaudio.com/"
+[app.windows]
+display_name = '^RIVAGE PM(10)? Editor( \d.*)?$'
+publisher = '^Yamaha'
+[app.macos]
+bundle_id = '^com\.yamaha\..*RIVAGE'
+bundle_name = '^RIVAGE PM.*Editor'
+
+[[app]]
+id = "venue"
+name = "VENUE"
+vendor = "Avid"
+kind = "editor"
+badge = "VE"
+# unconfirmed: path inferred, not confirmed; the page is account-gated
+download = "https://www.avid.com/support/venue-software"
+[app.windows]
+display_name = '^(Avid )?VENUE( Software| Standalone)?( \d.*)?$'
+publisher = '^Avid'
+
+[[app]]
+id = "dlive-director"
+name = "dLive Director"
+vendor = "Allen & Heath"
+kind = "editor"
+badge = "dL"
+# unconfirmed: hardware product page, not a confirmed software download page
+download = "https://www.allen-heath.com/hardware/dlive/"
+[app.windows]
+display_name = '^dLive Director( V?\d.*)?$'
+publisher = '^Allen & Heath'
+[app.macos]
+bundle_id = '(?i)^com\.allen.?heath\..*dlive'
+bundle_name = '^dLive Director'
+
+[[app]]
+id = "avantis-director"
+name = "Avantis Director"
+vendor = "Allen & Heath"
+kind = "editor"
+badge = "Av"
+# unconfirmed: hardware product page, not a software download page
+download = "https://www.allen-heath.com/hardware/avantis/"
+[app.windows]
+display_name = '^Avantis Director( V?\d.*)?$'
+publisher = '^Allen & Heath'
+[app.macos]
+bundle_id = '(?i)^com\.allen.?heath\..*avantis'
+bundle_name = '^Avantis Director'
+
+[[app]]
+id = "m32-edit"
+name = "M32-Edit"
+vendor = "Midas"
+kind = "editor"
+badge = "M3"
+download = "https://www.midasconsoles.com/en/products/0603-ADX"
+[app.windows]
+display_name = '^M32-Edit( V?\d.*)?$'
+[app.macos]
+bundle_id = '(?i)m32.?edit'
+bundle_name = '^M32-Edit$'
+
+[[app]]
+id = "ssl-solsa"
+name = "SOLSA"
+vendor = "Solid State Logic"
+kind = "editor"
+badge = "SL"
+download = "https://solidstatelogic.com/products/solsa"
+[app.windows]
+display_name = '^(SSL )?(Live )?SOLSA( V?\d.*)?$'
+publisher = '^Solid State Logic'
+
+[[app]]
+id = "grandma3-onpc"
+name = "grandMA3 onPC"
+vendor = "MA Lighting"
+kind = "editor"
+badge = "MA"
+download = "https://www.malighting.com/downloads/products/grandma3/"
+[app.windows]
+display_name = '^grandMA3( onPC)?( \d.*)?$'
+publisher = '^MA Lighting'
+[app.macos]
+bundle_id = '(?i)^com\.malighting\..*onpc'
+bundle_name = '^grandMA3 onPC'
+
+# ---- Self ----
+
+# Placeholder download: points at GitHub until the real releases page exists.
+[[app]]
+id = "showtime"
+name = "Showtime"
+vendor = "Showtime"
+kind = "self"
+badge = "St"
+# unconfirmed: placeholder until the Showtime releases page exists
+download = "https://github.com/"
+opens_files = false
+[app.windows]
+display_name = '^Showtime$'
+[app.macos]
+bundle_id = '^com\.showtime\.'
+bundle_name = '^Showtime$'
+
+# ---- Network check (spec section 10) ----
+[network]
+# Driver registry keywords for Energy-Efficient Ethernet / Green Ethernet.
+# A keyword counts as on when its value is anything but "0".
+eee_keywords = ["*EEE", "EEELinkAdvertisement", "EnableGreenEthernet", "AdvancedEEE"]
+# Apps that need Npcap to see AVDECC.
+npcap_needed_by = ["array-intelligence", "milan-manager", "hive"]
+# Regex on a Windows service's name or display name.
+bosch_dnssd = '(?i)bosch.*dns-?sd'
+# Regex on a UDP 5353 owner's program path, service name or display name.
+# Audinate's service runs as SYSTEM, so its path may be unreadable without
+# admin; its service display name ("Dante Discovery") still identifies it.
+audinate_mdns = '(?i)audinate|dante discovery'
+# UDP 5353 owners that share the port harmlessly and aren't counted.
+# Regex on program path, service name or display name.
+udp5353_ignore = ['(?i)^dnscache$', '(?i)\\(chrome|msedge|firefox|brave)\.exe$']
+
+[[network.virtual]]
+name = "Tailscale"
+match = '(?i)tailscale'
+[[network.virtual]]
+name = "WireGuard"
+match = '(?i)wireguard'
+[[network.virtual]]
+name = "Hyper-V"
+match = '(?i)hyper-v|^vethernet'
+[[network.virtual]]
+name = "VirtualBox"
+match = '(?i)virtualbox'
+[[network.virtual]]
+name = "ZeroTier"
+match = '(?i)zerotier'
+
+[network.messages]
+adapter-none = { problem = "No wired network adapter is connected.", fix = "Plug in the show network cable, or choose the show adapter below." }
+adapter-missing = { problem = "{adapter} isn't connected to this computer.", fix = "Plug it in, or choose another adapter below." }
+adapter-down = { problem = "{adapter} has no link.", fix = "Check the cable and the switch port." }
+adapter-no-ip = { problem = "{adapter} has no IP address.", fix = "Give it a fixed address in the network settings, or check the show network's DHCP server." }
+adapter-link-local = { problem = "{adapter} gave itself a fallback address ({ip}), so no DHCP server answered.", fix = "Give it a fixed address in the network settings, or check the show network's DHCP server." }
+winpcap = { problem = "WinPcap {version} is installed. {apps} can't see AVDECC with it.", fix = "Uninstall WinPcap, then install Npcap from npcap.com." }
+npcap-missing = { problem = "Npcap isn't installed. Without it, {apps} can't see AVDECC.", fix = "Install Npcap from npcap.com." }
+eee-on = { problem = "Energy saving is on for {adapter} ({settings}). It can cause dropouts and lost devices.", fix = "In Device Manager, open {device} → Advanced, and set {settings} to Disabled." }
+mdns-shared = { problem = "{names} are using the mDNS port at the same time. Devices can go missing from discovery.", fix = "Quit or stop the one you don't need. Services are in Windows Services (services.msc)." }
+bosch-stopped = { problem = "Bosch DNS-SD is stopped while Audinate's mDNS service holds the mDNS port.", fix = "Open Windows Services (services.msc) and start Bosch DNS-SD. If it won't start, stop Dante Discovery, start Bosch DNS-SD, then start Dante Discovery again." }
+virtual-up = { problem = "Another app may be interfering with mDNS: {names}.", fix = "Turn {names} off while you're on the show network." }

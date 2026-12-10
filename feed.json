@@ -1,0 +1,127 @@
+{
+  "format": 1,
+  "generated": "2026-12-10T14:53:09Z",
+  "catalog_format": 1,
+  "apps": {
+    "araneo": {
+      "version": "1.10.1",
+      "download": "https://www.luminex.be/download-araneo/",
+      "released": "2026-03-18",
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "array-intelligence": {
+      "version": "1.4.1",
+      "download": "https://legacy.adamson.ai/support/downloads-directory/design-and-control/arrayintelligence",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "avantis-director": {
+      "version": "2.03",
+      "download": "https://www.allen-heath.com/hardware/avantis/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "dante-controller": {
+      "version": "4.18.1.2",
+      "download": "https://www.audinate.com/products/software/dante-controller",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "dante-virtual-soundcard": {
+      "version": "4.5.2.3",
+      "download": "https://www.audinate.com/dante-virtual-soundcard",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "digico-offline": {
+      "version": "22",
+      "download": "https://support.digico.biz/",
+      "released": "2026-03-26",
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "dlive-director": {
+      "version": "2.12",
+      "download": "https://www.allen-heath.com/hardware/dlive/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "grandma3-onpc": {
+      "version": "2.5.1.1",
+      "download": "https://www.malighting.com/downloads/products/grandma3/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "hive": {
+      "version": "1.4.0",
+      "download": "https://github.com/christophe-calmejane/Hive/releases/latest",
+      "released": "2025-12-19",
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "la-network-manager": {
+      "version": "2026.3",
+      "download": "https://www.l-acoustics.com/products/network-manager/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "m32-edit": {
+      "version": "4.4.0",
+      "download": "https://www.midasconsoles.com/en/products/0603-ADX",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "milan-manager": {
+      "version": "3.0.3",
+      "download": "https://milanmanager.com/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "rivage-pm-editor": {
+      "version": "7.2.0",
+      "download": "https://www.yamahaproaudio.com/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "sennheiser-wsm": {
+      "version": "4.9.0",
+      "download": "https://www.sennheiser.com/wsm",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "showtime": {
+      "version": "0.1.0",
+      "download": "https://github.com/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "soundvision": {
+      "version": "2026.4",
+      "download": "https://www.l-acoustics.com/products/soundvision/",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "ssl-solsa": {
+      "version": "6.2.14",
+      "download": "https://solidstatelogic.com/products/solsa",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "venue": {
+      "version": "8.0",
+      "download": "https://www.avid.com/support/venue-software",
+      "released": "2025-01-23",
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "wireless-workbench": {
+      "version": "7.9.0",
+      "download": "https://www.shure.com/en-US/products/software/wwb",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    },
+    "wireshark": {
+      "version": "5.0.0",
+      "download": "https://www.wireshark.org/download.html",
+      "released": null,
+      "confirmed": "2026-12-10T14:53:09Z"
+    }
+  }
+}
